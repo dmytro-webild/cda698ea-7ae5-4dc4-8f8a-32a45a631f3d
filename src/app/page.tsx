@@ -227,9 +227,9 @@ export default function LandingPage() {
             "Full Roof Tear-Off & Replacement",            "Premium Material Options",            "Enhanced Ventilation System",            "Extended Workmanship Warranty"],
           button: {
             text: "Get Custom Quote",            href: "#contact"},
-          imageSrc: "http://img.b2bpic.net/free-photo/panorama-chisinau-arena-filmed-drone-sunset-moldova_1268-16014.jpg",          imageAlt: "New roof installation on a modern home"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EuzSVT4CkeB7l1Fg7DaacMKX8s/uploaded-1781043534509-97ete44x.png",          imageAlt: "New roof installation on a modern home"},
       ]}
-      title="Transparent Pricing for Every Roofing Need"
+      title="  Roofing For Everyone In Need"
       description="Choose from our flexible service plans designed to provide the best value and protection for your home. Get a clear estimate tailored to your project."
     />
   </div>
